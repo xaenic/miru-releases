@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v1.1/Miru-1.1.apk",
-  "sha256": "64f36aad42451d26a1d0a57a0fd3ad00f1adefc11e21b99326c56187fd40b6ff",
-  "size": 5041076,
-  "notes": "Sources now update by themselves without a new app, and Miru can update itself from here on. Adds AniZone (Japanese audio, English subtitles) and clearer errors when something can't load."
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v1.2/Miru-1.2.apk",
+  "sha256": "e3198a90450a9918748bc0712b7d1ae97eebe9754fd68f7868408cad3bff3dc2",
+  "size": 5074694,
+  "notes": "New Saikou-style look, a new player with swipe for brightness and volume, a weekly Schedule, and a What's new page."
 }
