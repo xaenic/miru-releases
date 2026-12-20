@@ -1,0 +1,53 @@
+{
+  "sources": [
+    {
+      "id": "anizone",
+      "name": "AniZone",
+      "type": "anime",
+      "version": 1,
+      "file": "anizone.js",
+      "imageHeaders": {
+        "Referer": "https://anizone.to/"
+      },
+      "sha256": "0ca8b567531eacf873772e65e07e2a72d1567b7c3aee5b0457855f0c82155f97"
+    },
+    {
+      "id": "xanime",
+      "name": "xanime",
+      "type": "anime",
+      "version": 1,
+      "file": "xanime.js",
+      "sha256": "a01fde81510c95cfbe8df6500df3549ef535a42836db0cea37cf6ff79ffe97ac"
+    },
+    {
+      "id": "animegg",
+      "name": "AnimeGG",
+      "type": "anime",
+      "version": 1,
+      "file": "animegg.js",
+      "sha256": "46353baec8168496e890162187ab5f7fafe9ad38777931abf0847a31aaa53140"
+    },
+    {
+      "id": "mangadex",
+      "name": "MangaDex",
+      "type": "manga",
+      "version": 1,
+      "file": "mangadex.js",
+      "imageHeaders": {
+        "User-Agent": "Miru/1.0 (Android)"
+      },
+      "sha256": "1d4a9d0bac7f8a328a7bae8ce2b2cbfcf2ea03fc40218b9b52d1ea2d7b6b56e3"
+    },
+    {
+      "id": "mangapill",
+      "name": "MangaPill",
+      "type": "manga",
+      "version": 1,
+      "file": "mangapill.js",
+      "imageHeaders": {
+        "Referer": "https://mangapill.com/"
+      },
+      "sha256": "489093d54b4e7781ff12bc6c1f30603e3930d467d70b5ec88cd37eab59fabab8"
+    }
+  ]
+}
