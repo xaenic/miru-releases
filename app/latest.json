@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v1.2/Miru-1.2.apk",
-  "sha256": "e3198a90450a9918748bc0712b7d1ae97eebe9754fd68f7868408cad3bff3dc2",
-  "size": 5074694,
-  "notes": "New Saikou-style look, a new player with swipe for brightness and volume, a weekly Schedule, and a What's new page."
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v1.3/Miru-1.3.apk",
+  "sha256": "682961075a78c5235183386fa9a43de0dcaf1021d4825cbb6c98ad598fb89076",
+  "size": 5091318,
+  "notes": "Animated splash, animations across the app (Settings > Animations to change them), and pinch to zoom in the player."
 }
