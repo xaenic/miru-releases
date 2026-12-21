@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "2.4",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v2.4/Miru-2.4.apk",
-  "sha256": "cf40b234f0a261b529ca7081ee6f3f4467e695090e098b941f79bfa6c68d6323",
-  "size": 5087931,
-  "notes": "Gradient backgrounds, a cleaner casting remote, and instant update checks."
+  "versionCode": 17,
+  "versionName": "2.5",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v2.5/Miru-2.5.apk",
+  "sha256": "ba8dcfbb27e9937a2d6f9d5bc04162a8ddb80e42b2bff64c06446c347b3811f1",
+  "size": 5089306,
+  "notes": "Sleep timer, recent searches, Library sorting, mark episodes watched, and a new AnimeHeaven source."
 }
