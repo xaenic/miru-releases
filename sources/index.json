@@ -28,6 +28,14 @@
       "sha256": "46353baec8168496e890162187ab5f7fafe9ad38777931abf0847a31aaa53140"
     },
     {
+      "id": "animeheaven",
+      "name": "AnimeHeaven",
+      "type": "anime",
+      "version": 1,
+      "file": "animeheaven.js",
+      "sha256": "c9f294d4f1d7913a37508690f965164c1182ab639e831d47a5646a393f5cde2e"
+    },
+    {
       "id": "mangadex",
       "name": "MangaDex",
       "type": "manga",
