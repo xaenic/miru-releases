@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3.1",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v1.3.1/Miru-1.3.1.apk",
-  "sha256": "22a5ecece41d54b2784c12cd9ad5912512e460a5212c379e2d83f6625da98552",
-  "size": 5091354,
-  "notes": "Subtitles stay whole and on screen when you pinch to zoom."
+  "versionCode": 6,
+  "versionName": "1.4",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v1.4/Miru-1.4.apk",
+  "sha256": "e17f3b7053ce262fe326f5bc4bcfcda5b5fd19d8efde506c53c11e1d474a25f9",
+  "size": 5092641,
+  "notes": "Smoother animations, Up next card near the end of an episode, search fixes (Black Clover now shows up), new manga source Weeb Central."
 }
