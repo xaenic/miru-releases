@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.5",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v1.5/Miru-1.5.apk",
-  "sha256": "eb524e566b044343c4f3971dc936afb418f768f0842edb3824fb7c64d7bf0d83",
-  "size": 5142021,
-  "notes": "Easier episode picking for long shows (find, ranges, number grid), sort oldest/newest, Episodes in the player and Chapters in the reader, and account sign-in (ready for when the account server is back)."
+  "versionCode": 8,
+  "versionName": "1.6",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v1.6/Miru-1.6.apk",
+  "sha256": "26eba077b3234ea9c3f4beeab4be05a532fbee5dd2392399dbbedcd1107888fa",
+  "size": 5142061,
+  "notes": "Continue watching shows each episode's own picture when there is one."
 }
