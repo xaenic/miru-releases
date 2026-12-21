@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "2.3",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v2.3/Miru-2.3.apk",
-  "sha256": "7c9b12ca370d73557d75889ec61e477306711460cb061c3aad088f0c8114dc29",
-  "size": 5087843,
-  "notes": "Casting remote with volume, subtitles and Fit/Fill, subtitles borrowed from other sources, a live casting notification, and a thinner seek bar."
+  "versionCode": 16,
+  "versionName": "2.4",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v2.4/Miru-2.4.apk",
+  "sha256": "cf40b234f0a261b529ca7081ee6f3f4467e695090e098b941f79bfa6c68d6323",
+  "size": 5087931,
+  "notes": "Gradient backgrounds, a cleaner casting remote, and instant update checks."
 }
