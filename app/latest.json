@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.7",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v1.7/Miru-1.7.apk",
-  "sha256": "beecbe86be825f09bd124981e3ea789f80fd0219342b4d9619c8694498cc418f",
-  "size": 5158597,
-  "notes": "Back keeps your place, time and battery in the player, Library editing, and updates that install themselves."
+  "versionCode": 10,
+  "versionName": "1.8",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v1.8/Miru-1.8.apk",
+  "sha256": "badd3625f44a086e056ba4c1a3777ad42eba7290b029123f667c10f3ec75b36a",
+  "size": 5158757,
+  "notes": "Edit from Home (Edit button and long-press to remove), cast button on every screen with a Playing-on-TV bar, and one-page titles on TV."
 }
