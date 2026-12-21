@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "2.1",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v2.1/Miru-2.1.apk",
-  "sha256": "6763a81ce3dd080393f776ecb2144cf431d67d8f18f2b1a7ddf90bcedc04e566",
-  "size": 5071179,
-  "notes": "Casting to the app on your TV now works, and picking the TV opens the app on it straight away."
+  "versionCode": 14,
+  "versionName": "2.2",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v2.2/Miru-2.2.apk",
+  "sha256": "35ac99abd3c89c19ec8e536f392f2cfc115ca5e2c87eeb45e8936d8669a79e16",
+  "size": 5071275,
+  "notes": "Casting keeps going when you leave the app, with a live notification you can control it from."
 }
