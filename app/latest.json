@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "1.9",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v1.9/Miru-1.9.apk",
-  "sha256": "576caa402fb5caf88a113c84a112b554ed9fbab5c33e8e172ed1e495d831491c",
-  "size": 5158885,
-  "notes": "Show pages open on episodes, next-episode countdown, unaired episodes hidden, and Back from Continue watching goes to the show."
+  "versionCode": 12,
+  "versionName": "2.0",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v2.0/Miru-2.0.apk",
+  "sha256": "806ce186d5f02995e614b989cbe3a098c1547df57bca7fb7f0f11ad6d34e63d3",
+  "size": 5071131,
+  "notes": "Cast to the app on your TV like Netflix, a TV player you can use with the remote, smaller buttons, and an upright remote while casting."
 }
