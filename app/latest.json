@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.8",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v1.8/Miru-1.8.apk",
-  "sha256": "badd3625f44a086e056ba4c1a3777ad42eba7290b029123f667c10f3ec75b36a",
-  "size": 5158757,
-  "notes": "Edit from Home (Edit button and long-press to remove), cast button on every screen with a Playing-on-TV bar, and one-page titles on TV."
+  "versionCode": 11,
+  "versionName": "1.9",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v1.9/Miru-1.9.apk",
+  "sha256": "576caa402fb5caf88a113c84a112b554ed9fbab5c33e8e172ed1e495d831491c",
+  "size": 5158885,
+  "notes": "Show pages open on episodes, next-episode countdown, unaired episodes hidden, and Back from Continue watching goes to the show."
 }
