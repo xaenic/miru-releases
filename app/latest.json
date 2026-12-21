@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "2.2",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v2.2/Miru-2.2.apk",
-  "sha256": "35ac99abd3c89c19ec8e536f392f2cfc115ca5e2c87eeb45e8936d8669a79e16",
-  "size": 5071275,
-  "notes": "Casting keeps going when you leave the app, with a live notification you can control it from."
+  "versionCode": 15,
+  "versionName": "2.3",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v2.3/Miru-2.3.apk",
+  "sha256": "7c9b12ca370d73557d75889ec61e477306711460cb061c3aad088f0c8114dc29",
+  "size": 5087843,
+  "notes": "Casting remote with volume, subtitles and Fit/Fill, subtitles borrowed from other sources, a live casting notification, and a thinner seek bar."
 }
