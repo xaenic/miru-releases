@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.6",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v1.6/Miru-1.6.apk",
-  "sha256": "26eba077b3234ea9c3f4beeab4be05a532fbee5dd2392399dbbedcd1107888fa",
-  "size": 5142061,
-  "notes": "Continue watching shows each episode's own picture when there is one."
+  "versionCode": 9,
+  "versionName": "1.7",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v1.7/Miru-1.7.apk",
+  "sha256": "beecbe86be825f09bd124981e3ea789f80fd0219342b4d9619c8694498cc418f",
+  "size": 5158597,
+  "notes": "Back keeps your place, time and battery in the player, Library editing, and updates that install themselves."
 }
