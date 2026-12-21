@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "2.0",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v2.0/Miru-2.0.apk",
-  "sha256": "806ce186d5f02995e614b989cbe3a098c1547df57bca7fb7f0f11ad6d34e63d3",
-  "size": 5071131,
-  "notes": "Cast to the app on your TV like Netflix, a TV player you can use with the remote, smaller buttons, and an upright remote while casting."
+  "versionCode": 13,
+  "versionName": "2.1",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v2.1/Miru-2.1.apk",
+  "sha256": "6763a81ce3dd080393f776ecb2144cf431d67d8f18f2b1a7ddf90bcedc04e566",
+  "size": 5071179,
+  "notes": "Casting to the app on your TV now works, and picking the TV opens the app on it straight away."
 }
