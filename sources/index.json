@@ -48,6 +48,17 @@
         "Referer": "https://mangapill.com/"
       },
       "sha256": "489093d54b4e7781ff12bc6c1f30603e3930d467d70b5ec88cd37eab59fabab8"
+    },
+    {
+      "id": "weebcentral",
+      "name": "Weeb Central",
+      "type": "manga",
+      "version": 1,
+      "file": "weebcentral.js",
+      "imageHeaders": {
+        "Referer": "https://weebcentral.com/"
+      },
+      "sha256": "b099d4e3bd87d647f50e6f1a10770b75f0946f68490067332dc178bb548d8374"
     }
   ]
 }
