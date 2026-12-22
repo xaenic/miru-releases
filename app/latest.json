@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "2.5",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v2.5/Miru-2.5.apk",
-  "sha256": "ba8dcfbb27e9937a2d6f9d5bc04162a8ddb80e42b2bff64c06446c347b3811f1",
-  "size": 5089306,
-  "notes": "Sleep timer, recent searches, Library sorting, mark episodes watched, and a new AnimeHeaven source."
+  "versionCode": 18,
+  "versionName": "2.6",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v2.6/Miru-2.6.apk",
+  "sha256": "5929f1b4f3c60c9fc0440e0389e6875295ca5667002c50ccb16003d7d18a69bf",
+  "size": 5089358,
+  "notes": "Fixes episodes from servers that hide video behind a picture header."
 }
