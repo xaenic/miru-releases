@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "2.7",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v2.7/Miru-2.7.apk",
-  "sha256": "57061bbeac73a267f59e1c607cd52fe403e15853c6a5a3c824c75beef3863d61",
-  "size": 5089454,
-  "notes": "Pick several genres in Search, and Search keeps loading more results when you scroll."
+  "versionCode": 20,
+  "versionName": "2.8",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v2.8/Miru-2.8.apk",
+  "sha256": "05d882cc5fac09b4f1308be8412bab14ffc20795f2a10d00ba52a2b5c1eadf0f",
+  "size": 5537361,
+  "notes": "Offline downloads, Moments and clip export, subtitle style and sync, PiP, autoplay countdown, new-episode alerts, watch stats, custom lists, backup, ratings, Surprise me, new icon, themes and animations, Miruro source."
 }
