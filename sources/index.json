@@ -36,6 +36,14 @@
       "sha256": "c9f294d4f1d7913a37508690f965164c1182ab639e831d47a5646a393f5cde2e"
     },
     {
+      "id": "miruro",
+      "name": "Miruro",
+      "type": "anime",
+      "version": 1,
+      "file": "miruro.js",
+      "sha256": "27b83da3423128852219ecd814d83a8bb52bd41dd42d65e46916544042483784"
+    },
+    {
       "id": "mangadex",
       "name": "MangaDex",
       "type": "manga",
