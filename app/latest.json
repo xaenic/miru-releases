@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "2.9",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v2.9/Miru-2.9.apk",
-  "sha256": "64137b26e537ab11b0a94ee01e3a0a8e361a3bc616a305ef4a4369f178caadc5",
-  "size": 5553937,
-  "notes": "Featured section with trailer previews, bigger Continue watching cards, Top 10 row."
+  "versionCode": 22,
+  "versionName": "3.0",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v3.0/Miru-3.0.apk",
+  "sha256": "bf88324bb731536f480937f76d1b87a60794eab8e32e35e6fcc44c833020f675",
+  "size": 5741512,
+  "notes": "Miru 3: whole new design, new Home with Top 10, Spotlight and more, floating tab bar, new fox icon and launch animation."
 }
