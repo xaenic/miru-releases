@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "2.8",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v2.8/Miru-2.8.apk",
-  "sha256": "05d882cc5fac09b4f1308be8412bab14ffc20795f2a10d00ba52a2b5c1eadf0f",
-  "size": 5537361,
-  "notes": "Offline downloads, Moments and clip export, subtitle style and sync, PiP, autoplay countdown, new-episode alerts, watch stats, custom lists, backup, ratings, Surprise me, new icon, themes and animations, Miruro source."
+  "versionCode": 21,
+  "versionName": "2.9",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v2.9/Miru-2.9.apk",
+  "sha256": "64137b26e537ab11b0a94ee01e3a0a8e361a3bc616a305ef4a4369f178caadc5",
+  "size": 5553937,
+  "notes": "Featured section with trailer previews, bigger Continue watching cards, Top 10 row."
 }
