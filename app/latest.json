@@ -1,8 +1,8 @@
 {
-  "versionCode": 30,
-  "versionName": "3.8",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v3.8/Miru-3.8.apk",
-  "sha256": "7483d87bf018e7b68b48baec544d6facfc6a621a6ab6c58c881e14ccc8258606",
-  "size": 6746082,
-  "notes": "Fixed Zoom: on movies with black bars built into the picture, Zoom now crops in to fill the screen. Remote reads Fit / Zoom / Stretch."
+  "versionCode": 31,
+  "versionName": "3.9",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v3.9/Miru-3.9.apk",
+  "sha256": "2b5ebed201ec2348c050024160b353bcb3be8f8ffaeb72dc4ba9b013764da520",
+  "size": 6746218,
+  "notes": "New animated loaders everywhere: fox spark while loading, step-by-step player loading, spark progress bars."
 }
