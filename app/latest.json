@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "3.9",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v3.9/Miru-3.9.apk",
-  "sha256": "2b5ebed201ec2348c050024160b353bcb3be8f8ffaeb72dc4ba9b013764da520",
-  "size": 6746218,
-  "notes": "New animated loaders everywhere: fox spark while loading, step-by-step player loading, spark progress bars."
+  "versionCode": 32,
+  "versionName": "4.0",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v4.0/Miru-4.0.apk",
+  "sha256": "c32340c9247a5bde7dd329ed57af7f91ea97f778530c59b0afcd5bb88f39dea4",
+  "size": 6746398,
+  "notes": "Much faster loading (saved AniList results, no more endless loading when AniList is busy). Tap the current tab to jump to the top and reload."
 }
