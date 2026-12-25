@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "3.5",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v3.5/Miru-3.5.apk",
-  "sha256": "3d68f11032456bd99e5d33764fbaa592f64e5d7d3f4ba61bd9be4671435538a3",
-  "size": 6734580,
-  "notes": "Optional 18+ mode (off by default) with hstream, hentai.sh and WatchHentai sources, an 18+ pill, Include 18+ in Search and blurred covers."
+  "versionCode": 28,
+  "versionName": "3.6",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v3.6/Miru-3.6.apk",
+  "sha256": "06dff772bec0ea7b17352f80874632894311b70af16ee8ef57113e060f0c95a9",
+  "size": 6744066,
+  "notes": "18+ mode now has 11 sources."
 }
