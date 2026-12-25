@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "3.7",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v3.7/Miru-3.7.apk",
-  "sha256": "a7397832d792254cdf7074ffe2e566d3086c4c68a87f4e585273a4293aa814e7",
-  "size": 6746002,
-  "notes": "New animated intro (fox mask draws on, spark bursts, letters pop in) and a Disclaimer in Settings."
+  "versionCode": 30,
+  "versionName": "3.8",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v3.8/Miru-3.8.apk",
+  "sha256": "7483d87bf018e7b68b48baec544d6facfc6a621a6ab6c58c881e14ccc8258606",
+  "size": 6746082,
+  "notes": "Fixed Zoom: on movies with black bars built into the picture, Zoom now crops in to fill the screen. Remote reads Fit / Zoom / Stretch."
 }
