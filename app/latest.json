@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "3.1",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v3.1/Miru-3.1.apk",
-  "sha256": "4c17ca361e0b8264c2753cb47cc82ea374072d8f6f2806d91bfbd0ca994ed936",
-  "size": 5741560,
-  "notes": "Movies: a Movies pill on Home and in Search shows anime films."
+  "versionCode": 24,
+  "versionName": "3.2",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v3.2/Miru-3.2.apk",
+  "sha256": "7eee6b7f6722884098abc225f421a4b26a40579023dd23407defa5378dd34151",
+  "size": 5741608,
+  "notes": "Every shelf now has a clear View all button and a View all card at the end of the row."
 }
