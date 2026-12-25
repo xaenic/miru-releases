@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "3.2",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v3.2/Miru-3.2.apk",
-  "sha256": "7eee6b7f6722884098abc225f421a4b26a40579023dd23407defa5378dd34151",
-  "size": 5741608,
-  "notes": "Every shelf now has a clear View all button and a View all card at the end of the row."
+  "versionCode": 25,
+  "versionName": "3.3",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v3.3/Miru-3.3.apk",
+  "sha256": "773b43bef7393e369fe08b46e0238c2dedf1803a754731197b4108c4d4ed5f15",
+  "size": 5791016,
+  "notes": "New Anime and Manga tabs, and a proper movie page (no more Episode 1 for movies)."
 }
