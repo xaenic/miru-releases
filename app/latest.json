@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "3.3",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v3.3/Miru-3.3.apk",
-  "sha256": "773b43bef7393e369fe08b46e0238c2dedf1803a754731197b4108c4d4ed5f15",
-  "size": 5791016,
-  "notes": "New Anime and Manga tabs, and a proper movie page (no more Episode 1 for movies)."
+  "versionCode": 26,
+  "versionName": "3.4",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v3.4/Miru-3.4.apk",
+  "sha256": "a0e02c1bffd842cc7b5fee245ae0471c8ecdd307d705f66c2548299ce7655931",
+  "size": 6713490,
+  "notes": "Characters and voice actors, reviews and score charts, watch order, a much better manga reader with chapter downloads, widget, app lock, profiles, Google TV row, voice search, data saver."
 }
