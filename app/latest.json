@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "3.6",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v3.6/Miru-3.6.apk",
-  "sha256": "06dff772bec0ea7b17352f80874632894311b70af16ee8ef57113e060f0c95a9",
-  "size": 6744066,
-  "notes": "18+ mode now has 11 sources."
+  "versionCode": 29,
+  "versionName": "3.7",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v3.7/Miru-3.7.apk",
+  "sha256": "a7397832d792254cdf7074ffe2e566d3086c4c68a87f4e585273a4293aa814e7",
+  "size": 6746002,
+  "notes": "New animated intro (fox mask draws on, spark bursts, letters pop in) and a Disclaimer in Settings."
 }
