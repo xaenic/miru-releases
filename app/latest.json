@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "3.0",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v3.0/Miru-3.0.apk",
-  "sha256": "bf88324bb731536f480937f76d1b87a60794eab8e32e35e6fcc44c833020f675",
-  "size": 5741512,
-  "notes": "Miru 3: whole new design, new Home with Top 10, Spotlight and more, floating tab bar, new fox icon and launch animation."
+  "versionCode": 23,
+  "versionName": "3.1",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v3.1/Miru-3.1.apk",
+  "sha256": "4c17ca361e0b8264c2753cb47cc82ea374072d8f6f2806d91bfbd0ca994ed936",
+  "size": 5741560,
+  "notes": "Movies: a Movies pill on Home and in Search shows anime films."
 }
