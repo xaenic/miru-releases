@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "4.2",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v4.2/Miru-4.2.apk",
-  "sha256": "8ea17131ed443e205a001addec2a150d860ea9d1c37d97de782e0771d8e31862",
-  "size": 6864983,
-  "notes": "Skip button works with the TV remote and from the phone remote; new casting screen with the poster and a glow; casting notification is now a full media player."
+  "versionCode": 35,
+  "versionName": "4.3",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v4.3/Miru-4.3.apk",
+  "sha256": "9dad2deed32dbedff5c9430029a0dbf0deb7e3d450f401d712196083c8744f58",
+  "size": 6898011,
+  "notes": "Netflix-style TV controls with side panels; subtitle position on phone, TV and from the casting remote."
 }
