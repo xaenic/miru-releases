@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "4.0",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v4.0/Miru-4.0.apk",
-  "sha256": "c32340c9247a5bde7dd329ed57af7f91ea97f778530c59b0afcd5bb88f39dea4",
-  "size": 6746398,
-  "notes": "Much faster loading (saved AniList results, no more endless loading when AniList is busy). Tap the current tab to jump to the top and reload."
+  "versionCode": 33,
+  "versionName": "4.1",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v4.1/Miru-4.1.apk",
+  "sha256": "6a6c2d4e8121a07299089d9bfab4cb06f7a5a915de958bcae50470494694d66f",
+  "size": 6861594,
+  "notes": "Year in review, achievements, Up next queue, spin the wheel, mood picker, tags, volume boost and night mode, binge mode, reader auto-scroll and more."
 }
