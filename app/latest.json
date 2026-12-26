@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "4.1",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v4.1/Miru-4.1.apk",
-  "sha256": "6a6c2d4e8121a07299089d9bfab4cb06f7a5a915de958bcae50470494694d66f",
-  "size": 6861594,
-  "notes": "Year in review, achievements, Up next queue, spin the wheel, mood picker, tags, volume boost and night mode, binge mode, reader auto-scroll and more."
+  "versionCode": 34,
+  "versionName": "4.2",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v4.2/Miru-4.2.apk",
+  "sha256": "8ea17131ed443e205a001addec2a150d860ea9d1c37d97de782e0771d8e31862",
+  "size": 6864983,
+  "notes": "Skip button works with the TV remote and from the phone remote; new casting screen with the poster and a glow; casting notification is now a full media player."
 }
