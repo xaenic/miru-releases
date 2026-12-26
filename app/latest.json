@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "4.4",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v4.4/Miru-4.4.apk",
-  "sha256": "3ea7e6414f57e7396779f52aa8d9972ee60a51bb234bbc6d97564eefd206b67b",
-  "size": 6898079,
-  "notes": "New Disney+-style casting remote: clear glowing poster on top, controls below."
+  "versionCode": 37,
+  "versionName": "4.5",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v4.5/Miru-4.5.apk",
+  "sha256": "a79a1e903711e830d43ae9db55f6725e641c81b5bc347b41c5a40109916a3416",
+  "size": 6898127,
+  "notes": "Casting: subtitle size, colour, background, position and delay now apply on the TV."
 }
