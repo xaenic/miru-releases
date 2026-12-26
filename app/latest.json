@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "4.3",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v4.3/Miru-4.3.apk",
-  "sha256": "9dad2deed32dbedff5c9430029a0dbf0deb7e3d450f401d712196083c8744f58",
-  "size": 6898011,
-  "notes": "Netflix-style TV controls with side panels; subtitle position on phone, TV and from the casting remote."
+  "versionCode": 36,
+  "versionName": "4.4",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v4.4/Miru-4.4.apk",
+  "sha256": "3ea7e6414f57e7396779f52aa8d9972ee60a51bb234bbc6d97564eefd206b67b",
+  "size": 6898079,
+  "notes": "New Disney+-style casting remote: clear glowing poster on top, controls below."
 }
