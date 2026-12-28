@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "4.6",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v4.6/Miru-4.6.apk",
-  "sha256": "e9c320f830a55ebc9d69c863fe6cbe105f82cd1d6a743d781cf9e875d54c8132",
-  "size": 6932912,
-  "notes": "Reels: swipe through anime openings and endings. Light novels, reader dim/night/grayscale/invert, new chapter alerts, Mihon/Tachiyomi import and custom covers."
+  "versionCode": 39,
+  "versionName": "4.7",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v4.7/Miru-4.7.apk",
+  "sha256": "6136ef79d2146ab24f22aaf39d838fab12cf1d12607a2d0afe3934c68f9a5aca",
+  "size": 6933080,
+  "notes": "New Netflix-style TV look: slim icon menu that opens on focus, the title you're on fills the screen behind the rows, rows that stay in place, and a clear white focus outline."
 }
