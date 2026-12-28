@@ -2,7 +2,12 @@
 var API = "https://api.mangadex.org";
 var HEADERS = { "User-Agent": miru.appUA, "Accept": "application/json" };
 var IMAGE_HEADERS = { "User-Agent": miru.appUA };
-var RATINGS = "contentRating[]=safe&contentRating[]=suggestive";
+// 18+ titles only when the user turned them on (miru.adult is missing in older apps: safe only).
+function ratings() {
+    var all = "contentRating[]=safe&contentRating[]=suggestive";
+    if (typeof miru.adult === "function" && miru.adult()) all += "&contentRating[]=erotica&contentRating[]=pornographic";
+    return all;
+}
 
 function api(path) { return JSON.parse(miru.get(API + path, HEADERS)); }
 
@@ -21,7 +26,7 @@ function related(item, type) {
 
 var source = {
   search: function (query) {
-    var data = api("/manga?title=" + miru.encode(query) + "&limit=20&includes[]=cover_art&" + RATINGS + "&order[relevance]=desc");
+    var data = api("/manga?title=" + miru.encode(query) + "&limit=20&includes[]=cover_art&" + ratings() + "&order[relevance]=desc");
     return (data.data || []).map(function (manga) {
       var a = manga.attributes;
       if (!manga.id || !a) return null;
@@ -46,7 +51,7 @@ var source = {
     var all = [], offset = 0;
     while (offset < 5000) {
       var data = api("/manga/" + mangaId + "/feed?translatedLanguage[]=en&limit=500&offset=" + offset +
-        "&order[chapter]=desc&includes[]=scanlation_group&includeExternalUrl=0&includeEmptyPages=0&" + RATINGS);
+        "&order[chapter]=desc&includes[]=scanlation_group&includeExternalUrl=0&includeEmptyPages=0&" + ratings());
       var list = data.data || [];
       list.forEach(function (c) {
         var a = c.attributes || {};

@@ -47,12 +47,12 @@
       "id": "mangadex",
       "name": "MangaDex",
       "type": "manga",
-      "version": 1,
+      "version": 2,
       "file": "mangadex.js",
       "imageHeaders": {
         "User-Agent": "Miru/1.0 (Android)"
       },
-      "sha256": "1d4a9d0bac7f8a328a7bae8ce2b2cbfcf2ea03fc40218b9b52d1ea2d7b6b56e3"
+      "sha256": "2019de032c23b718deb59078464090ec9cba4404c6acbf6b119ac54e48fb8118"
     },
     {
       "id": "mangapill",
@@ -75,6 +75,51 @@
         "Referer": "https://weebcentral.com/"
       },
       "sha256": "b099d4e3bd87d647f50e6f1a10770b75f0946f68490067332dc178bb548d8374"
+    },
+    {
+      "id": "mangaball",
+      "name": "MangaBall",
+      "type": "manga",
+      "version": 1,
+      "api": 3,
+      "file": "mangaball.js",
+      "imageHeaders": {
+        "Referer": "https://mangaball.net/"
+      },
+      "sha256": "d9d34b81f58a79d401559f0b89d2392dfe55870d825d22388ab0da3e51f3293c"
+    },
+    {
+      "id": "asurascans",
+      "name": "Asura Scans",
+      "type": "manga",
+      "version": 1,
+      "file": "asurascans.js",
+      "imageHeaders": {
+        "Referer": "https://asurascans.com/"
+      },
+      "sha256": "5a1b4ee71a36df41964da6f769f9ce1048c16dcb9c2da76c330d1afa42b21dea"
+    },
+    {
+      "id": "flamecomics",
+      "name": "Flame Comics",
+      "type": "manga",
+      "version": 1,
+      "file": "flamecomics.js",
+      "imageHeaders": {
+        "Referer": "https://flamecomics.xyz/"
+      },
+      "sha256": "738182e5c067f0890ea7efa379bda86210ea7affd2be4193304161110f0c8c38"
+    },
+    {
+      "id": "mangakatana",
+      "name": "MangaKatana",
+      "type": "manga",
+      "version": 1,
+      "file": "mangakatana.js",
+      "imageHeaders": {
+        "Referer": "https://mangakatana.com/"
+      },
+      "sha256": "59701fc62368eed65b9ecd43ec10c56c3d51060c9241973bd447dfcba1b6f7f8"
     },
     {
       "id": "hstream",
