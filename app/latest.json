@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "4.7",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v4.7/Miru-4.7.apk",
-  "sha256": "6136ef79d2146ab24f22aaf39d838fab12cf1d12607a2d0afe3934c68f9a5aca",
-  "size": 6933080,
-  "notes": "New Netflix-style TV look: slim icon menu that opens on focus, the title you're on fills the screen behind the rows, rows that stay in place, and a clear white focus outline."
+  "versionCode": 40,
+  "versionName": "4.8",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v4.8/Miru-4.8.apk",
+  "sha256": "4e184c9702f288a4f1a5f9f06c64103544d13d39df6262f5558a257d37ab67e3",
+  "size": 6955901,
+  "notes": "Manga and manhwa that AniList doesn't have now show up in search and open with chapters straight from the site; chapter counts follow the site when it's ahead of AniList; new sources: MangaBall, Asura Scans, Flame Comics, MangaKatana."
 }
