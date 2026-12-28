@@ -75,6 +75,160 @@
         "Referer": "https://weebcentral.com/"
       },
       "sha256": "b099d4e3bd87d647f50e6f1a10770b75f0946f68490067332dc178bb548d8374"
+    },
+    {
+      "id": "hstream",
+      "name": "hstream",
+      "type": "anime",
+      "version": 1,
+      "api": 2,
+      "adult": true,
+      "file": "hstream.js",
+      "imageHeaders": {
+        "Referer": "https://hstream.moe/"
+      },
+      "sha256": "d194ef50c74b34b2c67e3162619ac58c54abb36c8af4668651a9c72195984db2"
+    },
+    {
+      "id": "hentaish",
+      "name": "hentai.sh",
+      "type": "anime",
+      "version": 1,
+      "api": 2,
+      "adult": true,
+      "file": "hentaish.js",
+      "imageHeaders": {
+        "Referer": "https://hentai.sh/"
+      },
+      "sha256": "95aa42007879d9c9097fbafbda074ff2df1d37d1000fbd739a646c48c77f92bf"
+    },
+    {
+      "id": "watchhentai",
+      "name": "WatchHentai",
+      "type": "anime",
+      "version": 1,
+      "api": 2,
+      "adult": true,
+      "file": "watchhentai.js",
+      "imageHeaders": {
+        "Referer": "https://watchhentai.net/"
+      },
+      "sha256": "64cf2819629a70432e60cb0a0d6744b2bcf566d33a4edfe7a2c908f9296956a9"
+    },
+    {
+      "id": "hanimu",
+      "name": "hanimu",
+      "type": "anime",
+      "version": 1,
+      "api": 2,
+      "adult": true,
+      "file": "hanimu.js",
+      "imageHeaders": {
+        "Referer": "https://hanimu.tv/"
+      },
+      "sha256": "35d763894057f8cb48cfc4d9d8f5e098d252c1cca9b0c3bb19bbce9abf2f657d"
+    },
+    {
+      "id": "henvids",
+      "name": "HenVids",
+      "type": "anime",
+      "version": 1,
+      "api": 2,
+      "adult": true,
+      "file": "henvids.js",
+      "imageHeaders": {
+        "Referer": "https://henvids.com/"
+      },
+      "sha256": "14f935dc005b11b71c1ed7f7b21f691a721f32e196f5e7e4ce87ee1fbb8656f3"
+    },
+    {
+      "id": "hentaiocean",
+      "name": "Hentai Ocean",
+      "type": "anime",
+      "version": 1,
+      "api": 2,
+      "adult": true,
+      "file": "hentaiocean.js",
+      "imageHeaders": {
+        "Referer": "https://hentaiocean.com/"
+      },
+      "sha256": "6f1858487b79bf16eace5902ca560fe9947f013a489fa0c9a8263060d8478f6d"
+    },
+    {
+      "id": "hentaverse",
+      "name": "Hentaverse",
+      "type": "anime",
+      "version": 1,
+      "api": 2,
+      "adult": true,
+      "file": "hentaverse.js",
+      "imageHeaders": {
+        "Referer": "https://hentaverse.com/"
+      },
+      "sha256": "0b7c3f992b848fae5cbd275c00c9a0b37700505fc217df6c306788b53a276ba3"
+    },
+    {
+      "id": "hahomoe",
+      "name": "haho.moe",
+      "type": "anime",
+      "version": 1,
+      "api": 2,
+      "adult": true,
+      "file": "hahomoe.js",
+      "imageHeaders": {
+        "Referer": "https://haho.moe/"
+      },
+      "sha256": "c2438bfdc744fe6c77ea766128627f4d609a1f69ebdc73201e79a3cce7b0f936"
+    },
+    {
+      "id": "hentaistream",
+      "name": "HentaiStream",
+      "type": "anime",
+      "version": 1,
+      "api": 2,
+      "adult": true,
+      "file": "hentaistream.js",
+      "imageHeaders": {
+        "Referer": "https://tube.hentaistream.com/"
+      },
+      "sha256": "bb90df27abe4883862e6291b5a01ec1a2da6e69d342168b246b537d4d4306464"
+    },
+    {
+      "id": "hentaihaven",
+      "name": "Hentai Haven",
+      "type": "anime",
+      "version": 1,
+      "api": 2,
+      "adult": true,
+      "file": "hentaihaven.js",
+      "imageHeaders": {
+        "Referer": "https://hentaihaven.xxx/"
+      },
+      "sha256": "33618bca2f240cac479d4009af6914a564f7894e54362173ab83cff83cb97082"
+    },
+    {
+      "id": "hentaiplay",
+      "name": "HentaiPlay",
+      "type": "anime",
+      "version": 1,
+      "api": 2,
+      "adult": true,
+      "file": "hentaiplay.js",
+      "imageHeaders": {
+        "Referer": "https://hentaiplay.net/"
+      },
+      "sha256": "b9dcce8ba6105bb3345b22a9e050d89bdfcc72f99e2232fec04058381a2b2c22"
+    },
+    {
+      "id": "novelfull",
+      "name": "NovelFull",
+      "type": "novel",
+      "version": 1,
+      "file": "novelfull.js",
+      "imageHeaders": {
+        "Referer": "https://novelfull.com/"
+      },
+      "sha256": "8aedc287874719fe3a1fde7cb90b24634f6297b04477d6e17e9e370207b45188"
     }
   ]
 }
