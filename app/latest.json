@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "4.9",
-  "apk": "https://github.com/xaenic/miru-releases/releases/download/v4.9/Miru-4.9.apk",
-  "sha256": "5ebbea6c229b65ecc417da4d166aa1d26f0968866393776050990762999d9379",
-  "size": 6956081,
-  "notes": "New reader controls: solid bars flush with the top and bottom, readable on white pages, page count with a smoother slider, and labelled chapter buttons. Pinch to zoom in and out in webtoon mode."
+  "versionCode": 44,
+  "versionName": "5.2",
+  "apk": "https://github.com/xaenic/miru-releases/releases/download/v5.2/Miru-5.2.apk",
+  "sha256": "e20bcd0073100f03a8a2121718d27976858e9e36209aef0a1158dd7494975c91",
+  "size": 6972729,
+  "notes": "Streak reminder: one evening notification when your reading streak is about to break, which opens the manga you read last. Also includes reading streaks with a daily goal (5.1) and the Library Updates tab (5.0)."
 }
